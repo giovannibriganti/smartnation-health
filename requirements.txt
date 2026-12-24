@@ -86,7 +86,7 @@ opentelemetry-semantic-conventions==0.64b0
 opentelemetry-util-http==0.64b0
 orjson==3.10.16
 overrides==7.7.0
-pandas==2.3.3
+pandas==3.1.2
 packaging==26.0
 parso==0.8.7
 pillow==10.3.0
